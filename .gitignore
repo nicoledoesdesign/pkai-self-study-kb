@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
